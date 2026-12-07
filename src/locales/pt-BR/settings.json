@@ -456,6 +456,10 @@
   "Comfy_Validation_Workflows": {
     "name": "Validar fluxos de trabalho"
   },
+  "Comfy_VueNodes_CaseInsensitiveModelSort": {
+    "name": "Ordenação sem diferenciar maiúsculas de minúsculas",
+    "tooltip": "Apenas Nodes 2.0. Ordena alfabeticamente as opções do widget de modelo, independentemente de maiúsculas e minúsculas. Quando desativado, as opções mantêm a ordem enviada pelo servidor."
+  },
   "Comfy_VueNodes_Enabled": {
     "name": "Design Moderno de Nós (Nodes 2.0)",
     "tooltip": "Moderno: renderização baseada em DOM com interatividade aprimorada, recursos nativos do navegador e design visual atualizado. Clássico: renderização tradicional em canvas."
@@ -463,6 +467,15 @@
   "Comfy_VueNodes_HideSafeModelExtensions": {
     "name": "Ocultar as extensões .safetensors e .sft",
     "tooltip": "Apenas Nodes 2.0. Oculte essas extensões em widgets de modelo fechados. Outras extensões permanecem visíveis; as opções do menu suspenso e os valores salvos mantêm os nomes completos dos arquivos."
+  },
+  "Comfy_VueNodes_ShowNestedValuePath": {
+    "name": "Mostrar o caminho que contém valores aninhados",
+    "options": {
+      "Always": "Sempre",
+      "Never": "Nunca",
+      "When Locked": "Quando bloqueado"
+    },
+    "tooltip": "Apenas Nodes 2.0. Mostra o caminho da pasta antes do nome do arquivo em widgets de modelo fechados. \"Quando bloqueado\" mostra-o apenas enquanto o widget estiver bloqueado em uma pasta. Enquanto estiver bloqueado, os valores dentro da pasta bloqueada mostram o caminho relativo a ela; outros valores mostram o caminho completo."
   },
   "Comfy_WidgetControlMode": {
     "name": "Modo de controle do widget",
